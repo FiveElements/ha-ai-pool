@@ -44,8 +44,9 @@ removed with its entry).
 
 ## Supported Home Assistant versions
 
-Requires **2026.11.0** or newer (`hacs.json` and the CI matrix). 2026.11 is
-the first release `pytest-homeassistant` covers, so nothing older can be tested.
+Requires **2026.12.0** or newer (`hacs.json` and the CI matrix). Only the
+floor is tested, and nothing older is claimed. 2026.11 is the first release
+`pytest-homeassistant` covers, so nothing before it can be tested at all.
 
 ## Releasing
 

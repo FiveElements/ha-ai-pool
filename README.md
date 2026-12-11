@@ -440,7 +440,7 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest tests/test_errors.py tests/test_strategi
 ```
 
 CI runs the full suite on Ubuntu against the Home Assistant versions listed
-in `.github/workflows/ci.yml` (currently the declared floor, **2026.12.0**),
+in `.github/workflows/ci.yml` (currently the declared floor, **2026.12.2**),
 plus `hassfest` and HACS validation. Pull requests also build the docs with
 `mkdocs build --strict`. Each `pytest-homeassistant` release pins the Home
 Assistant release with the same version, so the matrix selects versions by
@@ -471,7 +471,7 @@ entry.
 
 ### Supported Home Assistant versions
 
-Requires **2026.12.0** or newer, which is both the minimum declared in
+Requires **2026.12.2** or newer, which is both the minimum declared in
 `hacs.json` and the version CI tests against. Earlier versions are not
 supported: CI tests only the floor, and an untested version is not claimed.
 Nothing before 2026.11 could be tested anyway: the community test package

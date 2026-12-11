@@ -8,7 +8,7 @@ A Home Assistant custom integration (`custom_components/ai_pool`, HACS-installab
 fronts several AI provider entities with **one** pool entity, rotating calls to spread
 per-model daily quotas and failing over when a provider refuses. Four pool types:
 `ai_task`, `conversation`, `tts`, `stt`. Requires Python 3.14.2+ and Home Assistant
-2026.12.0+. Declared integration quality scale is **platinum** (`manifest.json`).
+2026.12.2+. Declared integration quality scale is **platinum** (`manifest.json`).
 
 The product is quota split across **accounts** (API keys / config entries), not across
 entity names. Two Google keys on `gemini-flash-latest` is the intended setup.
@@ -97,7 +97,7 @@ tested until this (or Ubuntu CI) has run:
 docker run --rm \
   -v "$PWD:/src" -v ha-ai-pool-pip:/root/.cache/pip -w /src \
   python:3.14-bookworm bash -lc '
-    pip install -q pytest-homeassistant==2026.12.0 pytest-cov==7.1.0 mypy==1.18.2
+    pip install -q pytest-homeassistant==2026.12.2 pytest-cov==7.1.0 mypy==1.18.2
     python scripts/component_requirements.py > /tmp/reqs.txt
     pip install -q -r /tmp/reqs.txt
     pytest tests -q --tb=short

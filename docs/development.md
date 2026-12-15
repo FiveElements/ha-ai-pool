@@ -57,8 +57,8 @@ git tag v0.9.0 && git push origin v0.9.0
 ```
 
 The release workflow writes the tag's version into the `manifest.json` it packs
-into `ai_pool.zip`, and attaches the zip to a GitHub release. HACS installs that
-zip, so the version users see always matches the tag. The repository's
+into `ai_pool.zip`, and attaches the zip to a GitHub release. The Marketplace
+installs that zip, so the version users see always matches the tag. The repository's
 `manifest.json` and `pyproject.toml` stay at `0.0.0` on purpose.
 
 It first runs CI (Ruff, tests, fuzz) and Validate (hassfest, HACS) on the

@@ -2,6 +2,7 @@
   "domain": "ai_pool",
   "name": "AI Pool",
   "after_dependencies": ["ai_task", "conversation", "stt", "tts"],
+  "categories": ["ai_voice"],
   "codeowners": ["@jmorille"],
   "config_flow": true,
   "documentation": "https://github.com/FiveElements/ha-ai-pool",

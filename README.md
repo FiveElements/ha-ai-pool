@@ -46,7 +46,7 @@ site, published from `docs/` on every push to `main`:
 | Page | Contents |
 | ---- | -------- |
 | [Home](https://fiveelements.github.io/ha-ai-pool/) | What a pool is, and what it cannot know |
-| [Install](https://fiveelements.github.io/ha-ai-pool/install/) | HACS, manual install, removal, parameters |
+| [Install](https://fiveelements.github.io/ha-ai-pool/install/) | Marketplace, manual install, removal, parameters |
 | [Configuration](https://fiveelements.github.io/ha-ai-pool/configuration/) | Strategies and failure handling |
 | [Routing](https://fiveelements.github.io/ha-ai-pool/routing/) | Quotas, 503 vs 429, cooldowns, accounts |
 | [Observability](https://fiveelements.github.io/ha-ai-pool/observability/) | Sensors, events, `ai_pool.reset_member` |
@@ -102,16 +102,28 @@ resort. A wrong guess about a quota should never turn into a silent no-op.
 
 ## Install
 
-### HACS
+<!-- ha-marketplace:exclude-start -->
 
-Add `https://github.com/FiveElements/ha-ai-pool` as a custom repository of type
-*Integration*, install **AI Pool**, restart Home Assistant, then add the
-integration from *Settings → Devices & Services*.
+### Marketplace
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=FiveElements&repository=ha-ai-pool&category=integration)
+
+The button opens AI Pool in the Marketplace built into Home Assistant, and offers
+to add the repository first if it is not listed yet. To add it by hand:
+
+1. Go to *Settings → Marketplace* and select **Add from link**. Home Assistant
+   asks you to connect a GitHub account if you have not yet.
+2. Enter `https://github.com/FiveElements/ha-ai-pool` and select **Add**.
+3. Open **AI Pool** in the list and select **Install**.
+
+Then add the integration from *Settings → Devices & Services*.
 
 ### Manual
 
 Copy `custom_components/ai_pool` into your Home Assistant `config/custom_components`
 directory and restart.
+
+<!-- ha-marketplace:exclude-end -->
 
 ### Removal
 
@@ -487,8 +499,8 @@ git tag v0.9.0 && git push origin v0.9.0
 ```
 
 The release workflow writes the tag's version into the `manifest.json` it packs
-into `ai_pool.zip`, and attaches the zip to a GitHub release. HACS installs that
-zip, so the version users see always matches the tag. The repository's
+into `ai_pool.zip`, and attaches the zip to a GitHub release. The Marketplace
+installs that zip, so the version users see always matches the tag. The repository's
 `manifest.json` and `pyproject.toml` stay at `0.0.0` on purpose.
 
 It first runs CI (Ruff, tests, fuzz) and Validate (hassfest, HACS) on the

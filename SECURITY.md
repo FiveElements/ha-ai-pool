@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the latest release receives fixes. HACS offers it as an update as soon as
+Only the latest release receives fixes. The Marketplace offers it as an update as soon as
 it is tagged.
 
 ## Reporting a vulnerability

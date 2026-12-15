@@ -1,10 +1,18 @@
 # Install
 
-## HACS
+## Marketplace
 
-Add [`https://github.com/FiveElements/ha-ai-pool`](https://github.com/FiveElements/ha-ai-pool)
-as a custom repository of type **Integration**, install **AI Pool**, restart
-Home Assistant, then add the integration from *Settings → Devices & Services*.
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=FiveElements&repository=ha-ai-pool&category=integration)
+
+The button opens AI Pool in the Marketplace built into Home Assistant, and offers
+to add the repository first if it is not listed yet. To add it by hand:
+
+1. Go to *Settings → Marketplace* and select **Add from link**. Home Assistant
+   asks you to connect a GitHub account if you have not yet.
+2. Enter `https://github.com/FiveElements/ha-ai-pool` and select **Add**.
+3. Open **AI Pool** in the list and select **Install**.
+
+Then add the integration from *Settings → Devices & Services*.
 
 ## Manual
 
